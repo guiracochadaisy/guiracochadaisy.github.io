@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title >Regiones del Ecuador </title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="apple-touch-icon" href="assets/img/apple-icon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/templatemo.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+
+    <!-- Load fonts style after rendering the layout styles -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+<!--
+
+-->
+</head>
+
+<body>
+
+        <a href="#top" class="btn-arriba">⬆</a>
+    <!-- Ventana flotante con información breve de Ecuador-->
+     <div id="modalEcuador" style="
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+">
+
+    <div style="
+    width:90%;
+    max-width:520px;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    color:white;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://upload.wikimedia.org/wikipedia/commons/e/e8/Flag_of_Ecuador.svg');
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    ">
+
+        <span onclick="document.getElementById('modalEcuador').style.display='none'" 
+        style="
+        position:absolute;
+        top:10px;
+        right:15px;
+        font-size:22px;
+        cursor:pointer;
+        font-weight:bold;
+        ">
+        ✖
+        </span>
+
+        <h2>Ecuador</h2>
+
+        <p>
+            Ecuador es un país ubicado en la región noroccidental de América del Sur, atravesado por la línea ecuatorial, de 
+            la cual toma su nombre. Antes de la llegada de los españoles, su territorio estuvo habitado por diversas culturas 
+            indígenas como los Quitus, Caras, Cañaris y otras civilizaciones avanzadas que desarrollaron agricultura, comercio y
+             organización social.
+        </p>
+
+        <p>
+            Se divide en Costa, Sierra, Amazonía e Insular.
+            Es uno de los países más biodiversos del mundo.
+        </p>
+
+        <button onclick="document.getElementById('modalEcuador').style.display='none'"
+        style="
+        margin-top:15px;
+        padding:10px 15px;
+        border:none;
+        border-radius:8px;
+        cursor:pointer;
+        font-weight:bold;
+        background:white;
+        color:#003566;
+        ">
+            Cerrar
+        </button>
+
+    </div>
+
+</div>
+    
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow">
+        <div class="container d-flex justify-content-between align-items-center">
+
+            <a class="navbar-brand text-success logo h1 align-self-center" href="index.html">
+                Regiones del Ecuador
+             
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#templatemo_main_nav" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="align-self-center collapse navbar-collapse flex-fill  d-lg-flex justify-content-lg-between" id="templatemo_main_nav">
+                <div class="flex-fill">
+                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Costa</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">Sierra</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html">Amazonia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Región Insular</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+    <!-- Close Header -->
+
+    <!-- Modal -->
+    <div class="modal fade bg-white" id="templatemo_search" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="w-100 pt-1 mb-5 text-right">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form action="" method="get" class="modal-content modal-body border-0 p-0">
+                <div class="input-group mb-2">
+                    <input type="text" class="form-control" id="inputModalSearch" name="q" placeholder="Search ...">
+                    <button type="submit" class="input-group-text bg-success text-light">
+                        <i class="fa fa-fw fa-search text-white"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+
+    <!-- Una galeria de imagenes con informacion de la region -->
+    <div id="template-mo-zay-hero-carousel" class="carousel slide" data-bs-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-bs-target="#template-mo-zay-hero-carousel" data-bs-slide-to="0" class="active"></li>
+            <li data-bs-target="#template-mo-zay-hero-carousel" data-bs-slide-to="1"></li>
+            <li data-bs-target="#template-mo-zay-hero-carousel" data-bs-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="container">
+                    <div class="row p-5">
+                        <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
+                            <img class="img-fluid" src="./assets/img/COSTA.jpeg" alt="">
+                        </div>
+                        <div class="col-lg-6 mb-0 d-flex align-items-center">
+                            <div class="text-align-left align-self-center">
+                                <h3 class="h2">La región Costa o Litoral de Ecuador</h3>
+                                <p>
+                                    Situada entre la cordillera de los Andes y el océano Pacífico, es una franja de aproximadamente 640 km conocida por sus playas, manglares y clima cálido.
+                                   <br>Abarca provincias como Guayas, Manabí, Esmeraldas, Santa Elena, El Oro, Los Ríos y Santo Domingo, destacando por su rica gastronomía a base de mariscos y productos locales, ecoturismo y cultura.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="container">
+                    <div class="row p-5">
+                        <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
+                            <img class="img-fluid" src="./assets/img/C1.jpg" alt="">
+                        </div>
+                        <div class="col-lg-6 mb-0 d-flex align-items-center">
+                            <div class="text-align-left">
+                                <h3 class="h2">Su Clima</h3>
+                                <p>
+                                   Su clima cálido y tropical durante casi todo el año. Las temperaturas suelen oscilar entre los 22 y 26 °C, con variaciones según la zona. En el norte predomina un clima húmedo con abundantes lluvias, mientras que en el sur es más seco. Estas condiciones hacen que la región sea ideal para la agricultura y el turismo. Además, la influencia del océano regula el clima en gran parte del territorio.
+                                   
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="container">
+                    <div class="row p-5">
+                        <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
+                            <img class="img-fluid" src="./assets/img/c2.jpg" alt="">
+                        </div>
+                        <div class="col-lg-6 mb-0 d-flex align-items-center">
+                            <div class="text-align-left">
+                                <h3 class="h2">Su Economía</h3>
+                                <p>La economía de la región se basa principalmente en la agricultura, la pesca y el comercio. Se cultivan productos como banano, cacao, café y arroz, muchos de ellos destinados a la exportación. También destaca la actividad portuaria, especialmente en ciudades como Guayaquil. El turismo es otra fuente importante de ingresos debido a sus playas y paisajes. Todo esto convierte a la Costa en una región clave para el desarrollo del Ecuador.
+
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a class="carousel-control-prev text-decoration-none w-auto ps-3" href="#template-mo-zay-hero-carousel" role="button" data-bs-slide="prev">
+            <i class="fas fa-chevron-left"></i>
+        </a>
+        <a class="carousel-control-next text-decoration-none w-auto pe-3" href="#template-mo-zay-hero-carousel" role="button" data-bs-slide="next">
+            <i class="fas fa-chevron-right"></i>
+        </a>
+    </div>
+    <!-- End Banner Hero -->
+
+ <!-- Breve descripción de los lugares mas visitadas de la region -->
+    <section class="container py-5">
+        <div class="row text-center pt-3">
+            <div class="col-lg-6 m-auto">
+                <h1 class="h1">Lugares más conocidos</h1>
+                <p>
+                    Estos son los lugares que más turismo tienen en la región costa. 
+                </p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12 col-md-4 p-5 mt-3">
+                <a href="https://www.youtube.com/watch?v=jlGg7hU-rP8" target="_blank" rel="noopener noreferrer"><img src="./assets/img/MONTAÑITA.jpg" class="rounded-circle img-fluid border"></a>
+                <h5 class="text-center mt-3 mb-3"> <br>Montañita</h5>
+                <div class="text-center">
+                                <p>
+                                    Es una vibrante comuna costera ubicada en la provincia de Santa Elena, Ecuador. Conocida mundialmente como la "Capital del Surf" del país, atrae a una mezcla ecléctica de surfistas, mochileros y turistas internacionales por su atmósfera bohemia y su intensa vida nocturna.
+                               </p>
+                            </div>
+            </div>
+            <div class="col-12 col-md-4 p-5 mt-3">
+                <a href="https://www.youtube.com/watch?v=0UDHxds6BIU" target="_blank" rel="noopener noreferrer"><img src="./assets/img/SALINAS.jpg" class="rounded-circle img-fluid border"></a>
+                <h2 class="h5 text-center mt-3 mb-3">Salinas</h2>
+                <div class="text-center">
+                                <p>
+                                Conocida como la "Capital del Sol", es el balneario más importante y visitado de Ecuador. Ubicada en la provincia de Santa Elena, aproximadamente a 144 km de Guayaquil, se destaca por su moderna infraestructura hotelera, playas de aguas cálidas y una vibrante vida nocturna.
+                                 </p>
+                            </div>
+            </div>
+            <div class="col-12 col-md-4 p-5 mt-3">
+                <a href="https://www.youtube.com/watch?v=L5LIACZf0H0" target="_blank" rel="noopener noreferrer"><img src="./assets/img/MALECON2000.jpg" class="rounded-circle img-fluid border"></a>
+                <h2 class="h5 text-center mt-3 mb-3"> <br>Malecón 2000</h2>
+                            <div class="text-center">
+                                <p>
+                                Oficialmente conocido como Malecón Simón Bolívar, es un paseo marítimo de 2,5 kilómetros ubicado en la orilla del río Guayas, en el corazón de Guayaquil. Es considerado uno de los proyectos de regeneración urbana más exitosos del mundo y el sitio más visitado de la ciudad.
+                                </p>
+                            </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <!-- platos tipicos de la region-->
+    <section class="bg-light">
+        <div class="container py-5">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+                    <h1 class="h1">Gastronomia</h1>
+                    <p>
+                        Se destaca por el uso intensivo de mariscos frescos, plátano verde, maní y coco, reflejando una rica mezcla de influencias indígenas, españolas y afrodescendientes.
+
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <a>
+                            <img src="./assets/img/ENCEBOLLADO3.png" class="card-img-top" alt="...">
+                        </a>
+                        <div class="card-body">
+                            <ul class="list-unstyled d-flex justify-content-between">
+                                <li>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                </li>
+                               
+                            </ul>
+                            <h4>Encebollado</h4>
+                            
+                            <p class="card-text">
+                                Sopa de pescado (albacora) con yuca, cebolla curtida y cilantro; considerado el plato insignia.
+                            </p>
+                           
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <a>
+                            <img src="./assets/img/BOLON1.jpg" class="card-img-top" alt="...">
+                        </a>
+                        <div class="card-body">
+                            <ul class="list-unstyled d-flex justify-content-between">
+                                <li>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-muted fa fa-star"></i>
+                                    <i class="text-muted fa fa-star"></i>
+                                </li>
+
+                            </ul>
+                            <h3>Bolón de Verde</h3>
+                            <p class="card-text">
+                                Bolas de plátano verde asado o frito, rellenas de queso, chicharrón o ambos.
+                            </p>
+                        
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <a>
+                            <img src="./assets/img/ENCOCADO.webp" class="card-img-top" alt="...">
+                        </a>
+                        <div class="card-body">
+                            <ul class="list-unstyled d-flex justify-content-between">
+                                <li>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                    <i class="text-warning fa fa-star"></i>
+                                </li>
+                            </ul>
+                            <h3>Encocado</h3>
+                            <p class="card-text">
+                                Mariscos (pescado, camarón, concha) cocinados en una salsa de coco, típico de Esmeraldas.
+                                </p>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="row text-center pt-5 pb-3">
+            <div class="col-lg-6 m-auto">
+                <h1 class="h1">Cultura y Costumbres</h1>
+                <p>
+                    La costa ecuatoriana se distingue por su cultura alegre, afroecuatoriana y montubia, marcada por el rodeo montubio, los amorfinos, la música de marimba y una rica gastronomía basada en mariscos y plátano verde. 
+
+                </p>
+                <br>
+            </div>
+        </div>
+        <div class="row">
+
+            <div class="col-md-6 col-lg-3 pb-5 text-center">
+                <h4>Rodeo Motubio</h4>
+                    <br> <br>
+                    <a>
+                            <img src="./assets/img/RODEO.jpg" class="card-img-top" alt="...">
+                        </a>
+                     <p class="text-center" >
+                              <br>Celebrado principalmente el 12 de octubre en provincias como Guayas, Los Ríos y Manabí, destaca la destreza del vaquero y la cultura campesina.
+
+                                </p>
+            </div>
+             <div class="col-md-6 col-lg-3 pb-5 text-center">
+                    <h4>Amorfinos</h4>
+                    <br> <br>
+                    <a>
+                            <img src="./assets/img/AMORFINOS.png" class="card-img-top" alt="...">
+                        </a>
+                     <p class="text-center" >
+                              <br>Versos rimados, humorísticos y románticos propios de la cultura montubia, a menudo improvisados durante celebraciones.
+
+                                </p>
+            </div>
+             <div class="col-md-6 col-lg-3 pb-5 text-center">
+                    <h4>Marimba</h4>
+                    <br> <br>
+                    <a>
+                            <img src="./assets/img/MARIMBA.jpg" class="card-img-top" alt="...">
+                        </a>
+                     <p class="text-center" >
+                              <br>Patrimonio de la provincia de Esmeraldas, representa la herencia africana con música y baile enérgico.
+                                </p>
+            </div>
+             <div class="col-md-6 col-lg-3 pb-5 text-center">
+                    <h4>Monigotes fin de Año</h4>
+                    <br> <br>
+                    <a>
+                            <img src="./assets/img/MONIGOTE.jpg" class="card-img-top" alt="...">
+                        </a>
+                     <p class="text-center" >
+                              <br>La tradicional quema de monigotes (año viejo) es una costumbre arraigada en todo el país, pero con gran fervor costeño.
+                                </p>
+            </div>
+        </div>
+
+        <section class="bg-light">
+        <div class="container py-5">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+            <video src="assets/img/COSTA-VIDEO.mp4" controls autoplay loop class="video-responsive"></video>
+                     <br> <br>
+                    <h1 class="h1">Posición Geográfica</h1>
+                    <p>
+                       La región Costa (o Litoral) de Ecuador se ubica al oeste de la cordillera de los Andes y al este del océano Pacífico, extendiéndose en una franja de llanuras bajas y colinas. Abarca aproximadamente 67,250 Km2 entre el río Mataje al norte (límite con Colombia) y el río Zarumilla al sur (límite con Perú).
+                    </p>
+                    <a href="https://www.youtube.com/watch?v=U46pYLvwelQ" target="_blank" rel="noopener noreferrer">
+                            <img src="./assets/img/COSTAFOTO.webp" class="card-img-top" alt="...">
+                        </a>
+                        <!-- REGIÓN COSTA DEL ECUADOR -->
+
+<div style="margin: 30px auto; text-align:center;">
+<br>
+
+     <!-- Boton para calcular los habitantes de una provincia-->
+    <h2 style="margin-bottom:15px;">
+        Seleccione una provincia de la Región Costa
+    </h2>
+
+    <select 
+        id="provincia" 
+        onchange="mostrarHabitantes()"
+        style="
+            padding:12px;
+            width:320px;
+            border-radius:10px;
+            border:1px solid #ccc;
+            font-size:16px;
+        "
+    >
+
+        <option value="">Seleccione una provincia</option>
+
+        <option value="3610000">Guayas</option>
+        <option value="801000">Manabí</option>
+        <option value="490000">El Oro</option>
+        <option value="480000">Los Ríos</option>
+        <option value="450000">Esmeraldas</option>
+        <option value="350000">Santa Elena</option>
+        <option value="430000">Santo Domingo de los Tsáchilas</option>
+
+    </select>
+
+    <h2 
+        id="resultado"
+        style="
+            margin-top:20px;
+            color:#003566;
+        "
+    >
+        Habitantes: 0
+    </h2>
+
+</div>
+
+<script>
+
+function mostrarHabitantes(){
+
+    let select = document.getElementById("provincia");
+
+    let habitantes = select.value;
+
+    let resultado = document.getElementById("resultado");
+
+    if(habitantes == ""){
+
+        resultado.innerHTML = "Habitantes: 0";
+
+    }else{
+
+        resultado.innerHTML =
+        "Habitantes: " +
+        Number(habitantes).toLocaleString("es-EC");
+
+    }
+
+}
+
+</script>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+    </section>
+    <!-- End Featured Product -->
+
+
+    <!-- Start Footer -->
+    <footer class="bg-dark" id="tempaltemo_footer">
+
+        <div class="w-100 bg-black py-3">
+            <div class="container">
+                <div class="row pt-2">
+                    <div class="col-12">
+                        <p class="text-left text-light">
+                            Copyright &copy; Unidad Educativa Checa
+                            | Realizado por: Daisy Guiracocha</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- End Footer -->
+
+    <!-- Start Script -->
+    <script src="assets/js/jquery-1.11.0.min.js"></script>
+    <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/templatemo.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <!-- End Script -->
+</body>
+
+</html>
